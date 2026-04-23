@@ -21,6 +21,12 @@ Terraformを用いて、EC2のCPU使用率をCloudWatch Alarmで監視し、SNS�
 - AWS CloudWatch
 - AWS SNS
 
+- ## ファイル構成
+- provider.tf : TerraformとAWS providerの設定
+- variables.tf : 変数定義
+- main.tf : CloudWatch Alarm、SNS Topic、SNS Subscription の定義
+- outputs.tf : 出力値の定義
+
 ## 工夫した点
 - 最小構成で監視と通知の流れが分かるようにした
 - 監視対象、通知先、しきい値がコード上で把握しやすい形にした
