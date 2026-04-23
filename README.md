@@ -32,10 +32,4 @@ Terraformを用いて、EC2のCPU使用率をCloudWatch Alarmで監視し、SNS�
 - Terraformで監視構成をコード化する考え方
 
 ## 補足
-今回は課金リスクを避けるため実デプロイは行わず、構成理解とコード化に重点を置いて作成しました。
-
-## 今後の改善
-- StatusCheckFailedの監視追加
-- メモリ監視の追加
-- CloudWatch Dashboardの追加
-- 実デプロイによる動作確認
+今回は課金リスクを避けつつ、まずはCloudWatch AlarmとSNS通知の構成理解・コード化に重点を置くため、実デプロイは行わずに作成しました。
